@@ -1,6 +1,6 @@
 {
   "name": "fazzaa-website",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "private": true,
   "scripts": {
     "dev": "node vendor.cjs && node server.cjs",
