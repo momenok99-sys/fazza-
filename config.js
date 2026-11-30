@@ -1,1 +1,1 @@
-window.FAZZAA_CONFIG = {enableSubmission:false,showReferenceLogos:false};
+window.FAZZAA_CONFIG = {enableSubmission:false};
