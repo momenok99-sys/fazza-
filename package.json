@@ -1,12 +1,14 @@
 {
   "name": "fazzaa-website",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "scripts": {
     "dev": "node vendor.cjs && node server.cjs",
     "start": "node vendor.cjs && node server.cjs",
     "build": "node vendor.cjs && node validate.cjs",
-    "test": "node validate.cjs"
+    "test": "node validate.cjs",
+    "sync:figma": "node scripts/sync-figma.cjs",
+    "fonts": "node scripts/setup-fonts.cjs"
   },
   "engines": {
     "node": ">=18"

@@ -3,3 +3,8 @@ public/
 .env
 .env.local
 .vercel/
+
+# Licensed user-owned fonts, supplied separately
+assets/fonts/*.ttf
+assets/fonts/*.woff
+assets/fonts/*.woff2
