@@ -1,1 +1,17 @@
-{"name":"fazzaa-website","version":"1.0.0","private":true,"scripts":{"dev":"node server.cjs","start":"node server.cjs","build":"node validate.cjs","test":"node validate.cjs"},"engines":{"node":">=18"}}
+{
+  "name": "fazzaa-website",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node vendor.cjs && node server.cjs",
+    "start": "node vendor.cjs && node server.cjs",
+    "build": "node vendor.cjs && node validate.cjs",
+    "test": "node validate.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "gsap": "3.13.0"
+  }
+}
