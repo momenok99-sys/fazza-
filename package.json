@@ -1,0 +1,1 @@
+{"name":"fazzaa-website","version":"1.0.0","private":true,"scripts":{"dev":"node server.cjs","start":"node server.cjs","build":"node validate.cjs","test":"node validate.cjs"},"engines":{"node":">=18"}}
